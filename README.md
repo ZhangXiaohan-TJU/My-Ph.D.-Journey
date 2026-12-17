@@ -22,5 +22,5 @@
 10. Zuo L, Wang H, **Zhang X**, et al. [Channel-Time Attention Based Patch-Attribute Alignment for Zero-Shot Fault Diagnosis](https://doi.org/10.1109/SMC54092.2024.10831666)[C]//_2024 IEEE International Conference on Systems, Man, and Cybernetics (SMC)_. IEEE, 2024: 5137-5142.
 
 ### 2.2. 申请专利
-1. **张笑寒**, 刘敏, 徐高威. 数据与机理融合的工控多模态生成式预训练模型构建方法: 上海市, CN118940108A[P]. 2024-11-12
+1. **张笑寒**, 刘敏, 徐高威. 数据与机理融合的工控多模态生成式预训练模型构建方法: 上海市, CN118940108B[P]. 2024-11-12
 2. **张笑寒**, 徐高威, 刘敏. 基于低秩适应和token剪枝的复杂动态系统多任务模型微调方法: 上海市, CN118643876A[P]. 2024-09-13
